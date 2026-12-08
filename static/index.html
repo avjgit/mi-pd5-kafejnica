@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="lv">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f0e7">
+    <title>Kafejnīca „Pupiņa”</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/app.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="page-width">
+            <p class="eyebrow">Kafija, kūkas un kas garšīgs</p>
+            <h1>Kafejnīca „Pupiņa”</h1>
+            <p class="intro">Izvēlies savu maltīti, un mēs parūpēsimies par pārējo.</p>
+        </div>
+    </header>
+
+    <main class="page-width page-content">
+        <section id="edienkarte" class="panel menu-panel" aria-labelledby="menu-title">
+            <div class="section-heading">
+                <p class="eyebrow">Svaigi pagatavots</p>
+                <h2 id="menu-title">Ēdienkarte</h2>
+            </div>
+            <div id="edienkarte-saturs" class="menu-content" aria-live="polite">
+                <p class="muted">Ielādē ēdienkarti…</p>
+            </div>
+        </section>
+
+        <div class="side-panels">
+            <section class="panel order-panel" aria-labelledby="order-title">
+                <div class="section-heading">
+                    <p class="eyebrow">Gatavs pasūtīt?</p>
+                    <h2 id="order-title">Tavs pasūtījums</h2>
+                </div>
+
+                <form id="pasutijuma-forma">
+                    <label class="field-label" for="klients">Tavs vārds</label>
+                    <input
+                        id="klients"
+                        name="klients"
+                        type="text"
+                        maxlength="40"
+                        autocomplete="name"
+                        placeholder="Piemēram, Marta"
+                        required
+                    >
+
+                    <p id="kopsumma" class="total" aria-live="polite">Kopā: 0,00 €</p>
+                    <p id="pasutijuma-pazinojums" class="message" role="status" aria-live="polite" hidden></p>
+
+                    <button class="button button-primary" type="submit">Pasūtīt</button>
+                </form>
+            </section>
+
+            <section id="statuss" class="panel status-panel" aria-labelledby="status-title">
+                <div class="section-heading">
+                    <p class="eyebrow">Jau pasūtīji?</p>
+                    <h2 id="status-title">Pārbaudi statusu</h2>
+                </div>
+
+                <form id="statusa-forma">
+                    <label class="field-label" for="pasutijuma-numurs">Pasūtījuma numurs</label>
+                    <div class="status-controls">
+                        <input
+                            id="pasutijuma-numurs"
+                            name="pasutijuma-numurs"
+                            type="number"
+                            min="1"
+                            step="1"
+                            inputmode="numeric"
+                            required
+                        >
+                        <button class="button button-secondary" type="submit">Pārbaudīt</button>
+                    </div>
+                </form>
+                <div id="statusa-rezultats" class="status-result" role="status" aria-live="polite"></div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="page-width">Ar rūpību gatavots kafejnīcā „Pupiņa”.</div>
+    </footer>
+</body>
+</html>
