@@ -2,12 +2,12 @@
     color-scheme: light;
     --ink: #2f2922;
     --muted: #71695e;
-    --paper: #f5f0e7;
+    --paper: #faf6f1;
     --panel: #fffdf9;
     --line: #e7ded0;
-    --accent: #315d4b;
-    --accent-dark: #244638;
-    --accent-soft: #e9f1eb;
+    --accent: #6f4e37;
+    --accent-dark: #4f3828;
+    --accent-soft: #f0e5da;
     --error: #a3302a;
     --error-soft: #fff0ed;
     --shadow: 0 16px 40px rgb(61 46 28 / 7%);
@@ -45,7 +45,7 @@ input {
 }
 
 .site-header .eyebrow {
-    color: #d7e5d9;
+    color: #eadbce;
 }
 
 .eyebrow {
@@ -76,7 +76,7 @@ h1 {
 .intro {
     max-width: 38rem;
     margin-bottom: 0;
-    color: #e4ede5;
+    color: #f2e7dc;
     font-size: 1.05rem;
 }
 
@@ -202,7 +202,7 @@ input[type="text"] {
 
 input:focus-visible,
 button:focus-visible {
-    outline: 3px solid #8ab59a;
+    outline: 3px solid #b58b6c;
     outline-offset: 2px;
 }
 
@@ -250,7 +250,7 @@ button:focus-visible {
 }
 
 .button-secondary:hover:not(:disabled) {
-    background: #dce9df;
+    background: #dfcebd;
 }
 
 .message {
@@ -338,7 +338,7 @@ button:focus-visible {
     }
 }
 
-@media (max-width: 560px) {
+@media (max-width: 600px) {
     .page-width {
         width: min(100% - 28px, 1120px);
     }
@@ -363,8 +363,14 @@ button:focus-visible {
     }
 
     .menu-item {
+        grid-template-columns: minmax(0, 1fr);
         gap: 8px;
         padding: 11px 10px;
+    }
+
+    .quantity-label {
+        justify-self: start;
+        text-align: left;
     }
 
     .quantity-input {
