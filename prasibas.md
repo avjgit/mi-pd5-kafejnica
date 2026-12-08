@@ -2,6 +2,7 @@
 
 ## Ideja
 
+
 Kafejnīcai „Pupiņa” vajag vienkāršu tīmekļa lietotni. Klients pārlūkā redz ēdienkarti,
 izvēlas ēdienus un daudzumu, ievada savu vārdu un nosūta pasūtījumu. Klients pēc pasūtījuma
 numura var pārbaudīt, vai pasūtījums ir gatavs. Barista maina pasūtījuma statusu
